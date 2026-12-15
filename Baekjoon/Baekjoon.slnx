@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Baekjoon/Baekjoon.vcxproj" />
+  <Project Path="Baekjoon/Baekjoon.vcxproj" Id="7b225d4d-6d27-475f-a6a5-074d7d9b5bd5" />
 </Solution>
